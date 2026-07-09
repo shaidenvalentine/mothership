@@ -96,7 +96,7 @@ export default async function VanDetailPage({
             <span className="ms-caption">Specifications</span>
           </Reveal>
           <dl className="mt-8 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-ms-graphite/60 bg-ms-graphite/60 sm:grid-cols-2 lg:grid-cols-3">
-            {vanSpecs.map((spec) => (
+            {(van.specs ?? vanSpecs).map((spec) => (
               <div key={spec.label} className="bg-ms-black p-8">
                 <dt className="ms-caption text-ms-ash">{spec.label}</dt>
                 <dd className="mt-2 text-body-lg text-ms-bone">{spec.value}</dd>
@@ -131,7 +131,7 @@ export default async function VanDetailPage({
         <Reveal y={20}>
           <div className="mt-24 flex flex-col items-start gap-6 border-t border-ms-graphite/60 pt-12 sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-xl font-display text-display-md leading-tight text-ms-bone">
-              One design. Built for you.
+              The next one is built for you.
             </p>
             <Link
               href="/configure"

@@ -5,7 +5,7 @@ import { RouteStub } from "@/components/placeholder/RouteStub";
 export const metadata: Metadata = {
   title: "Process",
   description:
-    "From discovery call to keys in hand — how a Mothership build works: deposit, ~2-month build, inspection, and handoff in San Diego or shipped across the US.",
+    "From discovery call to keys in hand — how a Mothership build works: design, deposit, build, inspection, and handoff in San Diego or shipped across the US.",
 };
 
 const steps = [
@@ -14,12 +14,12 @@ const steps = [
     body: "Meet Shaiden, talk through your vision, and confirm it's a fit.",
   },
   {
-    title: "Deposit",
-    body: "A 50% deposit secures your build slot. We purchase the van and begin preparation.",
+    title: "Design & deposit",
+    body: "We spec your build together — layout, systems, finishes — and a $25,000 deposit secures the next build slot.",
   },
   {
     title: "Build",
-    body: "Construction over approximately two months, with predictable timelines.",
+    body: "Your Mothership comes together in San Diego with our build partners, with regular updates as it progresses.",
   },
   {
     title: "Inspection",

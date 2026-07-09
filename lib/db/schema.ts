@@ -222,7 +222,7 @@ export const bookings = pgTable("bookings", {
 
 /* ------------------------------------------------------------------ */
 /* Team members — the reps a deal can be owned by / pay commission to. */
-/* (Kial, Shaiden, Brandon.)                                          */
+/* (Kial, Shaiden.)                                                   */
 /* ------------------------------------------------------------------ */
 export const teamMembers = pgTable("team_members", {
   id: serial("id").primaryKey(),

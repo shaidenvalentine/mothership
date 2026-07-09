@@ -123,7 +123,7 @@ export default async function PerformancePage() {
         Performance
       </h1>
       <p className="mt-2 text-sm text-ms-fog">
-        Sales, commissions and conversion for Kial, Shaiden and Brandon. Realized
+        Sales, commissions and conversion for the team. Realized
         = commission on delivered vans; projected = open deals still in the
         pipeline.
       </p>

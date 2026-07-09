@@ -4,13 +4,12 @@ import { Reveal } from "@/components/anim/Reveal";
 import { Media } from "@/components/media/Media";
 
 /**
- * Section 8 — The founders. Condensed merge story: Brandon (Head of Design &
- * Technology) + Shaiden (Head of Sales, Marketing & Branding). Full story
- * lives on /about.
+ * Section 8 — The founder. Shaiden Valentine's story in brief, with the
+ * SoCal Custom Vans build partnership. Full story lives on /about.
  */
 const roles = [
-  { name: "Brandon Buckley", role: "Head of Design & Technology" },
-  { name: "Shaiden Valentine", role: "Head of Sales, Marketing & Branding" },
+  { name: "Shaiden Valentine", role: "Founder & Lead Designer" },
+  { name: "SoCal Custom Vans", role: "Build Partner — San Diego" },
 ];
 
 export function Founders() {
@@ -19,24 +18,24 @@ export function Founders() {
       <div className="mx-auto grid max-w-[120rem] grid-cols-1 items-center gap-12 lg:grid-cols-2">
         <Reveal scaleFrom={1.05}>
           <Media
-            src="/images/lounge-warm.jpg"
-            alt="A Mothership interior, hand-built in San Diego"
+            src="/images/ph-portrait.jpg"
+            alt="Mothership — designed and built in San Diego"
             className="aspect-[4/5] w-full"
             sizes="(min-width: 1024px) 50vw, 100vw"
           />
         </Reveal>
 
         <Reveal y={24}>
-          <span className="ms-caption">The founders</span>
+          <span className="ms-caption">The founder</span>
           <h2 className="mt-6 max-w-xl font-display text-display-lg leading-[1.05] text-ms-bone">
-            Two builders. One vision.
+            Built from scratch. Obsessed with every detail.
           </h2>
           <p className="mt-6 max-w-md text-body-lg text-ms-fog">
-            Brandon built the most advanced stealth campervans in the industry.
-            Shaiden found him on YouTube, became his student, and mastered the
-            brand. Seven years later they merged — Brandon&apos;s engineering and
-            3D-printed interiors with Shaiden&apos;s design and storytelling — to
-            build the Mothership they&apos;d both always envisioned.
+            Shaiden Valentine grew up in San Diego with two loves — technology
+            and the outdoors — and built Mothership from nothing into a
+            seven-figure business whose vans have sold for over $400,000.
+            Alongside the craftsmen at SoCal Custom Vans, every build pushes
+            what a van can be.
           </p>
 
           <dl className="mt-10 space-y-5 border-t border-ms-graphite/60 pt-8">

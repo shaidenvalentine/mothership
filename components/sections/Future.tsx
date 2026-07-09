@@ -5,24 +5,23 @@ import { WordReveal } from "@/components/anim/WordReveal";
 
 /**
  * Section 9 — The future. Where Mothership's design principles go next:
- * vans → private jets → catamarans & yachts, all in the lightest 3D-printed
- * materials.
+ * vans → private jets → catamarans & yachts.
  */
 const verticals = [
   {
     tag: "On land",
     title: "Mothership Vans",
-    body: "Where it started — the all-electric, self-charging camper van of the future.",
+    body: "Where it started — the most advanced and luxurious overland campers on the road.",
   },
   {
     tag: "In the air",
     title: "Mothership Jets",
-    body: "Private jet interiors, reimagined in the lightest carbon-fiber 3D-printed materials.",
+    body: "Private jet interiors, reimagined with the same obsession for detail.",
   },
   {
     tag: "At sea",
     title: "Catamarans & Yachts",
-    body: "The same design language, brought to the water — lighter and stronger than ever built before.",
+    body: "The same design language, brought to the water.",
   },
 ];
 
@@ -30,7 +29,7 @@ export function Future() {
   return (
     <section className="relative overflow-hidden bg-ms-black px-6 py-36 lg:px-16">
       <Image
-        src="/images/render-desk.jpg"
+        src="/images/ph-office.jpg"
         alt=""
         fill
         sizes="100vw"
@@ -50,9 +49,10 @@ export function Future() {
         </h2>
         <Reveal y={16} delay={0.1}>
           <p className="mt-8 max-w-2xl text-body-lg text-ms-fog">
-            The principles we perfected in the van world — carbon-fiber 3D
-            printing, off-grid intelligence, an obsession with finish — don&apos;t
-            stop at the road. We&apos;re bringing them everywhere people travel.
+            The principles we perfected in the van world — off-grid
+            intelligence, five-star comfort, an obsession with finish —
+            don&apos;t stop at the road. We&apos;re bringing them everywhere
+            people travel.
           </p>
         </Reveal>
 

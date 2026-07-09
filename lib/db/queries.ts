@@ -417,15 +417,14 @@ export async function addTeamMember(name: string, role?: string | null) {
   await db.insert(teamMembers).values({ name, role: role ?? null });
 }
 
-/** Seed the three default reps the first time the team is empty. */
+/** Seed the default reps the first time the team is empty. */
 export async function ensureDefaultTeam(): Promise<void> {
   if (!db) return;
   const existing = await db.select().from(teamMembers).limit(1);
   if (existing.length > 0) return;
   await db.insert(teamMembers).values([
     { name: "Kial", role: "Sales" },
-    { name: "Shaiden", role: "Sales, Marketing & Branding" },
-    { name: "Brandon", role: "Design & Technology" },
+    { name: "Shaiden", role: "Founder — Sales, Marketing & Branding" },
   ]);
 }
 

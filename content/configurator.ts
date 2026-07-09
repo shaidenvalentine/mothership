@@ -7,8 +7,9 @@
  * each finish), drop them in `public/images/config/` and set `image` on the
  * option — the preview will use it automatically.
  *
- * No prices are shown by design — Mothership is price-on-request / secured
- * with a 50% deposit, so the configurator produces a build spec, not a quote.
+ * No prices are shown by design — custom builds are price-on-request (a
+ * $25,000 deposit reserves a build slot), so the configurator produces a
+ * build spec, not a quote.
  */
 
 export interface ConfigOption {
@@ -32,12 +33,12 @@ export interface ConfigGroup {
 /** Default preview imagery per surface (used until per-option renders exist). */
 export const previewImages: Record<"exterior" | "interior", { src: string; alt: string }> = {
   exterior: {
-    src: "/images/exterior-front.jpg",
+    src: "/images/ph-exterior-1.jpg",
     alt: "Mothership exterior",
   },
   interior: {
-    src: "/images/lounge-golden.jpg",
-    alt: "Mothership 3D-printed interior",
+    src: "/images/ph-lounge.jpg",
+    alt: "Mothership interior",
   },
 };
 
@@ -58,7 +59,7 @@ export const configGroups: ConfigGroup[] = [
     label: "Interior wood",
     surface: "interior",
     options: [
-      { id: "pale-oak", label: "Pale Oak", note: "Light, airy, Scandinavian.", swatch: "#c7a678" },
+      { id: "baltic-birch", label: "Baltic Birch", note: "Light, airy, Scandinavian.", swatch: "#c7a678" },
       { id: "american-walnut", label: "American Walnut", note: "Rich, dark, classic.", swatch: "#5a4231" },
       { id: "smoked-ash", label: "Smoked Ash", note: "Muted greige, modern.", swatch: "#6e6a64" },
     ],
@@ -70,7 +71,7 @@ export const configGroups: ConfigGroup[] = [
     options: [
       { id: "bone-leather", label: "Bone Leather", note: "Soft, pale full-grain.", swatch: "#e6decf" },
       { id: "espresso-leather", label: "Espresso Leather", note: "Deep brown full-grain.", swatch: "#3a2a21" },
-      { id: "slate-wool", label: "Slate Wool", note: "Textured cool-grey textile.", swatch: "#474c54" },
+      { id: "slate-alcantara", label: "Slate Alcantara", note: "Soft-touch technical suede.", swatch: "#474c54" },
     ],
   },
 ];

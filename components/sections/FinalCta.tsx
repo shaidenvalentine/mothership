@@ -13,7 +13,7 @@ export function FinalCta() {
   return (
     <section className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 text-center">
       <Image
-        src="/images/hero-exterior-sunset.jpg"
+        src="/images/ph-exterior-2.jpg"
         alt=""
         fill
         sizes="100vw"
@@ -28,8 +28,8 @@ export function FinalCta() {
       </h2>
       <Reveal y={20} delay={0.15} className="relative z-10">
         <p className="mx-auto mt-6 max-w-xl text-balance text-body-lg text-ms-fog">
-          A 50% deposit secures your build slot. About two months from deposit
-          to keys in hand.
+          A $25,000 deposit secures your build slot — or make Mothership 5
+          yours today.
         </p>
       </Reveal>
       <Reveal y={20} delay={0.25} className="relative z-10 mt-12 flex flex-col items-center gap-4 sm:flex-row">

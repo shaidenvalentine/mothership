@@ -31,7 +31,7 @@ export function CalEmbed() {
           Booking with Shaiden opens here soon.
         </h3>
         <p className="mt-3 max-w-sm text-body text-ms-fog">
-          In the meantime, email brandon@bucksd.com or DM @mothershipvehicles and
+          In the meantime, email shaidenvalentine@gmail.com or DM @mothershipvehicles and
           we&apos;ll get you scheduled.
         </p>
       </div>

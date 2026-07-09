@@ -5,14 +5,14 @@ export const site: SiteConfig = {
   wordmark: "MOTHERSHIP",
   tagline: "Luxury redefined.",
   description:
-    "The all-electric, self-charging, fully off-grid camper van of the future. A proprietary, carbon-fiber 3D-printed interior on the Mercedes Sprinter — built by hand in San Diego, delivered across the continental US.",
+    "Bespoke luxury overland campers on the Mercedes-Benz Sprinter — the most advanced adventure vehicles on the road. Designed in San Diego, built for weeks off the grid, delivered across the continental US.",
   url: "https://mothershipvans.com",
   address: "San Diego, California",
   copyright: "Mothership © 2026",
 
   navLinks: [
     { label: "Process", href: "/process" },
-    { label: "Builds", href: "/vans" },
+    { label: "Fleet", href: "/vans" },
     { label: "Events", href: "/events" },
     { label: "Tax Benefits", href: "/tax-benefits" },
     { label: "Creators", href: "/creators" },
@@ -27,7 +27,7 @@ export const site: SiteConfig = {
       links: [
         { label: "Reserve", href: "/configure" },
         { label: "The Build", href: "/technology" },
-        { label: "Builds", href: "/vans" },
+        { label: "Fleet", href: "/vans" },
         { label: "Process", href: "/process" },
       ],
     },

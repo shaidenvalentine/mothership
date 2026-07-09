@@ -1,77 +1,73 @@
-# Mothership — Business & Partnership Context
+# Mothership Vans — Business Context
 
-> This file is the source of truth for *how the business works*. Any tooling, automations,
-> admin-portal features, site copy, or commission math must align with what's below.
-> (Product/design/tech specifics live in the memory notes + README; this is the deal layer.)
+> Source of truth for *how the business works*. Any tooling, admin-portal features,
+> site copy, or commission math must align with what's below.
+>
+> **History note:** an earlier version of this file (and this site's first content
+> pass) described a partnership with Brandon Buckley around 3D-printed van interiors.
+> **That deal is off.** Do not reintroduce 3D-printing/patent/all-electric-van claims,
+> Brandon, bucksd.com content, or the two-SKU ($299K/$349K) pricing model.
 
 ## What Mothership is
-A luxury **3D-printed electric adventure van** company — the commercial face of Brandon
-Buckley's patent-pending 3D-printed van production system. Two SKUs only, no bespoke builds.
-Positioning: "The world's first 3D-printed luxury electric adventure van." Aesthetic: dark,
-modern, Apple/Rivian restraint (aligned with elysium.house). Avoid van-life clichés.
+**Mothership Vans** — a San Diego-based outfitter of bespoke luxury off-road overland
+campers on the Mercedes-Benz Sprinter, founded and owned by **Shaiden Valentine**.
+Mission: build the most advanced and luxurious overland campers in the world —
+"headquarters for adventure." Builds are crafted with partner shops (SoCal Custom
+Vans; recent builds produced with Sandy Vans). Aesthetic: dark, modern, Apple/Rivian
+restraint. Avoid van-life clichés.
 
-## The three people (clean ownership boundaries)
-- **Brandon Buckley** — Founder/CTO/Production (San Diego). Owns the patent, shop, build
-  process, Materialogix supplier relationship, demo van, **customer contracts (legal
-  counterparty) + deposit funds during builds**. Does all builds, QC, delivery, warranty,
-  technical support, shop content.
-- **Shaiden Valentine** — CEO/Brand & Sales (Bali + US). Owns the Mothership brand,
-  mothershipvans.com + all code/content, @mothershipvehicles, the customer/lead list, marketing.
-  Closes discovery calls.
-- **Kial** — Head of Sales Ops (Bali). Owns the AI lead-qualification pipeline (OpenClaw + n8n)
-  until Phase 2. Qualifies leads, books Shaiden's calendar with pre-call briefs, CRM hygiene,
-  weekly pipeline reporting.
+## The fleet (real builds — the record)
+| Build | Chassis | Status |
+|-------|---------|--------|
+| Mothership 1–2 | Sprinter | Sold |
+| Mothership 3 | 2021 Sprinter 170 4×4, Stone Gray | Sold (~$200K build) |
+| Mothership 4 | Sprinter | Sold |
+| Mothership 5 | 2023 Sprinter 170 Extended Dually AWD | **Available — $499K as configured** (flagship, 2-year build, Shaiden's dream rig) |
+| Mothership 6 | 2025 Sprinter 144 AWD | In build |
+| Mothership Cybertruck | Tesla Cybertruck | Experience vehicle — bookable via Turo/direct |
 
-## Product & economics
-| SKU | Wheelbase | Base price | Build cost |
-|-----|-----------|-----------|-----------|
-| Mothership 144 | 144" | $299,000 | ~$130,000 |
-| Mothership 170 | 170" | $349,000 | ~$150,000 |
-- Add-on menu: up to **$100K** optional bolt-ons per van (Brandon to finalize pricing).
-- Blended target ASP **$350K**, target gross margin **~57%**, build time **4–6 weeks**.
+Custom projects run **$300K–$450K+**; a **$25,000 deposit** reserves a build slot.
+
+## Signature product truths (safe to claim)
+- Starlink internet on every Mothership.
+- Serious off-grid power: up to 15 kWh self-heating lithium, 6,500W 48V inverting,
+  solar + secondary-alternator charging (M5); 600Ah+ RedArc system (M6).
+- Walkable 480W military-grade solar roof deck.
+- Invisible induction cooktop (a Mothership exclusive), steam-room bath,
+  fine-mist (Nebia-style) shower, three-stage water filtration, oversized tanks.
+- Best-in-class DC air conditioning (~480W draw, 50–70h per charge).
+- Off-road: Agile Offroad suspension packages, winches, up to 150,000 lumens (M3).
+- Finishes: Baltic birch, ceramic slate waterfall counters, Alcantara, stainless.
+- Seats 8 / sleeps 6 (M5).
+
+## The team
+- **Shaiden Valentine** — Founder, CEO, lead designer. Owns brand, site, socials
+  (@mothershipvehicles), customer list. Closes discovery calls. (Bali + San Diego.)
+- **Kial** — Head of Sales Ops (Bali). Lead qualification pipeline, books Shaiden's
+  calendar, CRM hygiene, pipeline reporting.
+- **SoCal Custom Vans / partner shops** — build execution (San Diego).
 
 ## Sales flow
-Lead (site form / IG DM / referral / influencer) → Kial's AI qualification → qualified leads
-booked to Shaiden's calendar w/ pre-call brief → Shaiden discovery call (144 vs 170, add-ons,
-timeline) → config finalized, **deposit collected** → Brandon contracts Materialogix for the
-3D-printed interior → shop assembly/finish/QC/delivery → commissions paid per closed sale.
-
-## Compensation — Phase 1 (three INDEPENDENT streams, % of sale price, tiers reset each calendar year)
-1. **Closing commission — Shaiden**, per closed deal: vans 1–2 = **8%**, 3–5 = **10%**,
-   6–9 = **12%**, 10+ = **15%**.
-2. **Setting commission — Kial**, per closed deal *sourced through the pipeline*: 1–2 = **2%**,
-   3–5 = **2.5%**, 6–9 = **3%**, 10+ = **3.5%**.
-3. **Brand royalty — Shaiden**, flat **3%** of *every* Mothership-branded sale, regardless of
-   who closed (compensates brand IP independently — do NOT assume "Shaiden closed" gates it).
-
-## Phases
-- **Phase 1 (≤5 vans, current):** no entity; contracts run through **Brandon's existing
-  entity**; Shaiden + Kial paid as 1099 per sale; no capex; production via Materialogix; organic
-  marketing only; best-efforts (no minimums/exclusivity); IP stays with original owners.
-- **Phase 2 (trigger: 5 vans sold within 12 months):** joint entity (DE C-corp or CA LLC);
-  brand IP contributed by Shaiden; patent licensed exclusively by Brandon; marketing budget
-  unlocked; pre-agreed equity Brandon 45–55% / Shaiden 30–40% / Kial earn-in 5–15% / hire pool
-  5–10%; 4-yr vest / 1-yr cliff; commissions continue from entity GM; **brand royalty converts
-  to equity (no double-dip)**.
-- **If trigger missed in 12 mo:** (A) Brandon buys out brand assets $75–150K, or (B) royalty
-  tail 3–5% of revenue for 3–5 yrs if he keeps the branding, or (C) mutual 6-mo extension.
+Lead (site form / IG DM / referral / creators program) → Kial qualification →
+discovery call with Shaiden → spec + deposit ($25K) → build with partner shop →
+delivery (San Diego pickup or continental-US shipping). Mothership 5 is also
+directly for sale; the Cybertruck rents via Turo.
 
 ## Software / tooling design constraints
-1. **Single source of truth for leads:** form → Kial's pipeline → CRM. Shaiden & Brandon read
-   from it; neither writes directly.
-2. **Contracts/deposits run through Brandon's entity in Phase 1** — any contract/invoice tooling
-   uses his entity, NOT a Mothership entity (none exists yet).
-3. **Commissions = 3 independent streams** (closing + setting + brand royalty), **tiers reset
-   annually** by the van's closed-sequence number that calendar year.
-4. **Brand royalty applies to all branded sales regardless of closer** — compute independently.
-5. **Phase 1 is human-driven:** NO e-commerce checkout, NO automated deposit collection, NO
-   customer-account/login system. Discovery call, close, and contract signing are all human.
-6. **Configurator = configured spec + estimated price → routes to a discovery call.** It is NOT
-   an order form.
+1. **No e-commerce checkout, no automated deposit collection, no customer logins.**
+   Discovery call, close, and contracts are human-driven.
+2. **Configurator = configured spec → routes to a consultation.** Not an order form.
+3. **Admin portal** (pipeline CRM, build tracker, commission engine) is internal;
+   SKUs, add-ons, and commission tiers are editable in Settings — code defaults are
+   fallbacks only.
+4. **Single source of truth for leads:** site forms → pipeline → CRM.
+5. Imagery: current /public/images assets are branded placeholders — replace with
+   real fleet photography (owned by Shaiden) as it's migrated from the old
+   Squarespace site / IG. Never reuse bucksd.com imagery.
 
-## Open items / loose ends
-- Sandy Vans lists Mothership (sandyvans.com) — remove once Brandon deal signed (Shaiden).
-- Mothership #6 in production at Sandy Vans — transition out cleanly.
-- "Mothership" trademark not yet filed — addressed at/before Phase 2.
-- Customer-contract entity name (Brandon's existing entity) — confirm for legal copy.
-- Final add-on menu + pricing — Brandon to provide.
+## Open items
+- Migrate real photography + any remaining copy from mothershipvans.com (Squarespace).
+- Keep the mothershipvans.com domain registration alive; point DNS to Vercel at launch.
+- Confirm creators-program vehicle and demo/viewing logistics post-rebrand.
+- Decide hello@mothershipvans.com (or similar) vs. personal email for site contact.
+- "Mothership" trademark not yet filed.

@@ -207,8 +207,7 @@ export default async function OrderDetailPage({
                 </div>
               ) : (
                 <p className="text-xs text-ms-ash">
-                  No add-on menu configured yet (Brandon to finalize — add them
-                  in Settings).
+                  No add-on menu configured yet — add options in Settings.
                 </p>
               )}
               <SubmitButton>Apply configuration</SubmitButton>

@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/hero-exterior-sunset.jpg",
+        url: "/images/ph-hero.jpg",
         width: 1200,
         height: 630,
-        alt: "The Mothership — a 3D-printed luxury electric camper van at sunset",
+        alt: "The Mothership — a bespoke luxury overland camper at sunset",
       },
     ],
   },
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${site.name} — Mercedes Sprinter luxury camper vans`,
     description: site.description,
-    images: ["/images/hero-exterior-sunset.jpg"],
+    images: ["/images/ph-hero.jpg"],
   },
 };
 

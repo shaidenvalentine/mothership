@@ -143,7 +143,7 @@ export function ViewingForm() {
 
       {status === "error" ? (
         <p className={errorClass}>
-          Something went wrong. Please try again or email brandon@bucksd.com.
+          Something went wrong. Please try again or email shaidenvalentine@gmail.com.
         </p>
       ) : null}
 

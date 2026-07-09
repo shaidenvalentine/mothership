@@ -8,40 +8,40 @@ import { Media } from "@/components/media/Media";
 export const metadata: Metadata = {
   title: "The Build",
   description:
-    "How the Mothership is made — a proprietary, aerospace-grade carbon-fiber 3D-printed interior on the Mercedes Sprinter, all-electric and self-charging, hand-built in San Diego.",
+    "How a Mothership is made — bespoke luxury overland campers on the Mercedes-Benz Sprinter, engineered for weeks off the grid and finished like a five-star suite.",
 };
 
 const pillars = [
   {
-    title: "Printed, not assembled",
-    body: "The interior is printed as continuous, organic forms instead of cut, screwed, and glued from flat panels. Fewer seams, fewer rattles, no hardware to loosen on rough roads — and shapes that simply can't be built by hand.",
+    title: "Designed bespoke",
+    body: "No two Motherships are alike. Every build starts with how you'll actually live in it — who sleeps where, who works where, how far off the pavement you'll go — and the layout, systems, and finishes follow.",
   },
   {
-    title: "Aerospace-grade composite",
-    body: "We print in a carbon-fiber composite: light, immensely strong, waterproof, and mold-resistant. The same logic as an aircraft cabin — strength where it matters, weight nowhere it doesn't.",
+    title: "Engineered for off-grid",
+    body: "Big self-heating lithium banks, high-output inverting, solar and alternator charging, oversized water tanks with three-stage filtration, and Starlink on every van. Weeks out, fully powered, fully connected.",
   },
   {
-    title: "Systems printed in",
-    body: "Ducting, wiring, and channels are routed inside the printed structure, not bolted on after. Every visible surface stays clean and intentional, and service points are designed in from the start.",
+    title: "Finished like a suite",
+    body: "Baltic birch cabinetry, ceramic slate waterfall countertops, Alcantara trim, real stainless. The comforts are real — full baths that double as steam rooms, induction kitchens that disappear into the counter.",
   },
   {
-    title: "Finished in real materials",
-    body: "The composite is the skeleton; the skin is real wood, leather, and stone. Premium where you touch it, engineered where you don't.",
+    title: "Built with proven partners",
+    body: "Assembled in San Diego with the craftsmen at SoCal Custom Vans, on the industry's proven platforms — Agile Offroad suspension, RedArc power, Mercedes-Benz underneath it all.",
   },
 ];
 
 const systems = [
   {
-    title: "All-electric, self-charging",
-    body: "No propane, no generator. A large battery bank with solar and drive charging keeps you fully off-grid for extended stays.",
+    title: "Power",
+    body: "Up to 15 kWh of lithium storage with 6,500W of 48V inverting in the flagship — plus walkable military-grade solar decking and secondary-alternator charging. No generator, no noise.",
   },
   {
     title: "On the Mercedes Sprinter",
-    body: "Built on the platform that's proven itself for a decade — 144\" or 170\" wheelbase, the chassis the rest of the industry trusts.",
+    body: "Built on the chassis the rest of the industry trusts — AWD and 4×4, 144\" or 170\" wheelbase, upgraded suspension and recovery gear for the way out.",
   },
   {
-    title: "Hand-built in San Diego",
-    body: "Printed and assembled in our own shop, quality-controlled by the team that designed it, then delivered anywhere in the continental US.",
+    title: "Built in San Diego",
+    body: "Designed and assembled in our home town, quality-controlled by the team that designed it, then delivered anywhere in the continental US.",
   },
 ];
 
@@ -51,8 +51,8 @@ export default function TheBuildPage() {
       {/* Hero */}
       <section className="relative flex min-h-[80vh] items-end overflow-hidden">
         <Media
-          src="/images/render-consoles.png"
-          alt="The 3D-printed Mothership interior — organic, seamless console forms"
+          src="/images/ph-systems.jpg"
+          alt="Mothership systems and craft"
           className="absolute inset-0 rounded-none border-0"
           imageClassName="object-cover"
           priority
@@ -65,13 +65,13 @@ export default function TheBuildPage() {
               <span className="ms-caption text-ms-ion">The build</span>
             </Reveal>
             <h1 className="mt-6 max-w-4xl font-display text-display-2xl leading-[0.98] text-ms-bone">
-              <WordReveal text="A proprietary 3D-printed interior." />
+              <WordReveal text="Bespoke, down to the bolts." />
             </h1>
             <Reveal y={16} delay={0.1}>
               <p className="mt-8 max-w-2xl text-body-lg text-ms-fog">
-                Most luxury vans are coachbuilt — flat panels cut and fitted by
-                hand. The Mothership is printed. That single decision changes
-                everything about how it looks, lasts, and lives.
+                Most camper vans are packages. A Mothership is a one-off —
+                designed around your life, engineered for weeks off the grid,
+                and finished like a five-star suite.
               </p>
             </Reveal>
           </div>
@@ -82,7 +82,7 @@ export default function TheBuildPage() {
       <section className="px-6 py-24 lg:px-16">
         <div className="mx-auto max-w-[120rem]">
           <Reveal y={12}>
-            <span className="ms-caption">Why printed</span>
+            <span className="ms-caption">The approach</span>
           </Reveal>
           <h2 className="mt-6 max-w-3xl font-display text-display-lg leading-tight text-ms-bone">
             <WordReveal text="Engineering you feel, not just specs you read." />
@@ -105,7 +105,7 @@ export default function TheBuildPage() {
         <div className="mx-auto max-w-[120rem]">
           <Reveal scaleFrom={1.04}>
             <Media
-              src="/images/systems-rear-doors.jpg"
+              src="/images/ph-garage.jpg"
               alt="Systems integrated behind the Mothership's rear doors"
               className="aspect-[21/9] w-full"
               sizes="100vw"
@@ -139,14 +139,14 @@ export default function TheBuildPage() {
           <Reveal y={20}>
             <div className="flex flex-col items-start gap-6 border-t border-ms-graphite/60 pt-12 sm:flex-row sm:items-center sm:justify-between">
               <p className="max-w-xl font-display text-display-md leading-tight text-ms-bone">
-                See it across every space.
+                See it across the fleet.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link
                   href="/vans"
                   className="rounded-md border border-ms-graphite px-6 py-3 text-ms-bone transition hover:border-ms-bone"
                 >
-                  Explore the build
+                  Explore the fleet
                 </Link>
                 <Link
                   href="/configure"

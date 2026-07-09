@@ -5,8 +5,8 @@ import { Media } from "@/components/media/Media";
 import { vans } from "@/content/vans";
 
 /**
- * Section 7 — Past builds. Editorial gallery of prior Motherships. Phase 3
- * turns this into the horizontal-scroll gallery with large imagery.
+ * Section 7 — The fleet. Editorial gallery of every numbered Mothership.
+ * Phase 3 turns this into the horizontal-scroll gallery with large imagery.
  */
 export function PastBuilds() {
   return (
@@ -14,9 +14,9 @@ export function PastBuilds() {
       <div className="mx-auto max-w-[120rem]">
         <div className="flex items-end justify-between">
           <Reveal>
-            <span className="ms-caption">The gallery</span>
+            <span className="ms-caption">The fleet</span>
             <h2 className="mt-6 font-display text-display-lg leading-none text-ms-bone">
-              Inside the Mothership.
+              Every Mothership so far.
             </h2>
           </Reveal>
           <Link
