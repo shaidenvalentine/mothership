@@ -5,12 +5,17 @@ import { CountUp } from "@/components/anim/CountUp";
  * scrolls into view.
  */
 const stats = [
-  { prefix: "~", value: 2, suffix: " mo", label: "from deposit to keys in hand" },
   {
     prefix: "",
-    value: 1,
-    suffix: " design",
-    label: "perfected through years of real-world experience",
+    value: 6,
+    suffix: " builds",
+    label: "each the most advanced van of its year",
+  },
+  {
+    prefix: "",
+    value: 15,
+    suffix: " kWh",
+    label: "of onboard lithium energy in the flagship",
   },
   {
     prefix: "Lower ",

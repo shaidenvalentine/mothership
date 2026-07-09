@@ -1,7 +1,7 @@
 /**
  * Shared-password admin auth.
  *
- * Only Shaiden + Brandon use the admin, so a single shared password is enough.
+ * Only Shaiden (and trusted teammates) use the admin, so a single shared password is enough.
  * On success we mint a short-lived JWT (jose, HS256) and store it in an
  * httpOnly cookie; `middleware.ts` verifies it on every /admin request (edge
  * safe — no DB needed). Token verification is split out from the next/headers

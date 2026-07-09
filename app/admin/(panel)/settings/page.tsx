@@ -185,7 +185,7 @@ export default async function SettingsPage() {
       <section className="mt-6 rounded-xl border border-ms-graphite/60 bg-ms-obsidian p-6">
         <h2 className="font-display text-xl text-ms-bone">Team</h2>
         <p className="mt-1 text-xs text-ms-ash">
-          Deal owners and commission payees (Kial, Shaiden, Brandon).
+          Deal owners and commission payees.
         </p>
         <ul className="mt-4 space-y-2">
           {team.map((m) => {

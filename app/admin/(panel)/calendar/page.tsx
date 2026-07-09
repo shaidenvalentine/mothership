@@ -20,7 +20,7 @@ export default async function CalendarPage() {
 
   return (
     <div className="max-w-4xl">
-      <span className="ms-caption">Demo van</span>
+      <span className="ms-caption">Viewings</span>
       <h1 className="mt-2 font-display text-display-md text-ms-bone">
         Rental calendar
       </h1>

@@ -9,16 +9,16 @@ import { WordReveal } from "@/components/anim/WordReveal";
  */
 const claims = [
   {
-    text: "All-electric. Self-charging. Off-grid for weeks.",
-    image: "/images/exterior-head-on.jpg",
+    text: "Off-grid for weeks. Connected everywhere.",
+    image: "/images/ph-exterior-1.jpg",
   },
   {
-    text: "A proprietary 3D-printed interior — carbon-fiber light, impossibly strong.",
-    image: "/images/render-consoles.png",
+    text: "A five-star hotel experience, parked anywhere on Earth.",
+    image: "/images/ph-lounge.jpg",
   },
   {
-    text: "Two builders. Seven years. One vision, finally merged.",
-    image: "/images/lounge-golden.jpg",
+    text: "Six builds in. Each one the most advanced van of its year.",
+    image: "/images/ph-offroad.jpg",
   },
 ];
 

@@ -236,7 +236,7 @@ export function CreatorApplicationForm({
             {...register("agreeRules")}
           />
           <span>
-            I&apos;ve read the house rules above and will treat the demo van
+            I&apos;ve read the house rules above and will treat the van
             accordingly — no heavy off-roading, no towing, smoke-free, returned
             cleaner than I got it. I&apos;ll carry comprehensive auto insurance
             in my name, cover charging costs, and take full responsibility for
@@ -250,7 +250,7 @@ export function CreatorApplicationForm({
 
       {status === "error" ? (
         <p className={errorClass}>
-          Something went wrong. Please try again or email brandon@bucksd.com.
+          Something went wrong. Please try again or email shaidenvalentine@gmail.com.
         </p>
       ) : null}
 

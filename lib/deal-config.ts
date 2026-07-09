@@ -1,7 +1,7 @@
 /**
- * Product (SKU) and commission configuration — the numbers from the Phase-1
- * partnership deal (see CLAUDE.md). Stored in the `settings` table so they're
- * editable in the admin, with these deal-accurate values as the fallback.
+ * Product (SKU) and commission configuration. Stored in the `settings` table
+ * so they're editable in the admin, with these values as the fallback.
+ * Costs are internal estimates — adjust per deal in the admin.
  */
 import { getSetting } from "@/lib/db/queries";
 
@@ -37,11 +37,11 @@ export interface CommissionConfig {
 }
 
 export const DEFAULT_SKUS: Sku[] = [
-  { code: "144", name: "Mothership 144", priceCents: 299_000_00, costCents: 130_000_00 },
-  { code: "170", name: "Mothership 170", priceCents: 349_000_00, costCents: 150_000_00 },
+  { code: "M5", name: "Mothership 5 (flagship)", priceCents: 499_000_00, costCents: 300_000_00 },
+  { code: "CUSTOM", name: "Custom Build (from)", priceCents: 300_000_00, costCents: 200_000_00 },
 ];
 
-/** Placeholder add-on menu — Brandon to finalize pricing (up to $100K/van). */
+/** Placeholder add-on menu — populate in admin Settings as options firm up. */
 export const DEFAULT_ADDONS: AddOn[] = [];
 
 export const DEFAULT_COMMISSION_CONFIG: CommissionConfig = {

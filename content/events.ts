@@ -40,7 +40,7 @@ export const events: PublicEvent[] = [
     start: "2026-06-12",
     end: "2026-06-15",
     blurb:
-      "Walk through the full build, talk to the team, and step inside the 3D-printed interior. Find us in the vehicle showcase.",
+      "Walk through the full build, talk to the team, and step inside a Mothership for yourself. Find us in the vehicle showcase.",
     url: "https://www.overlandexpo.com/",
     appointments: true,
   },
@@ -52,7 +52,7 @@ export const events: PublicEvent[] = [
     start: "2026-08-08",
     end: "2026-08-08",
     blurb:
-      "An afternoon at the shop. See the van up close, meet Brandon and Shaiden, and test the systems for yourself.",
+      "An afternoon at the shop. See the van up close, meet Shaiden and the build team, and test the systems for yourself.",
     appointments: true,
   },
   {
@@ -63,7 +63,7 @@ export const events: PublicEvent[] = [
     start: "2026-09-26",
     end: "2026-09-27",
     blurb:
-      "Our home-turf show. The demo van will be open all weekend for walk-throughs.",
+      "Our home-turf show. The van will be open all weekend for walk-throughs.",
     url: "https://adventurevanexpo.com/",
     appointments: false,
   },

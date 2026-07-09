@@ -9,9 +9,9 @@ import { ReserveForm } from "@/components/forms/ReserveForm";
 import { defaultSelections, buildSpecLines } from "@/content/configurator";
 
 const steps = [
-  "A 50% deposit secures your build slot.",
-  "We purchase the van and begin your build.",
-  "About two months from deposit to keys in hand.",
+  "A $25,000 deposit secures your build slot.",
+  "We design the full spec with you, then the build begins.",
+  "Regular updates from the shop until keys are in hand.",
 ];
 
 export function ConfigureExperience() {

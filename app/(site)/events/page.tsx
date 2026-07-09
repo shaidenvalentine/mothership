@@ -9,7 +9,7 @@ import { ViewingForm } from "@/components/forms/ViewingForm";
 export const metadata: Metadata = {
   title: "See it in person",
   description:
-    "Where the Mothership demo van will be next — events, shows, and open houses. Or book a private in-person viewing.",
+    "Where you can see a Mothership in person next — events, shows, and open houses. Or book a private viewing.",
 };
 
 export default function EventsPage() {
@@ -18,8 +18,8 @@ export default function EventsPage() {
       {/* Hero */}
       <section className="relative flex min-h-[70vh] items-end overflow-hidden">
         <Image
-          src="/images/exterior-front.jpg"
-          alt="The Mothership demo van"
+          src="/images/ph-exterior-1.jpg"
+          alt="A Mothership on location"
           fill
           priority
           sizes="100vw"
@@ -36,9 +36,9 @@ export default function EventsPage() {
             </h1>
             <Reveal y={16} delay={0.1}>
               <p className="mt-8 max-w-2xl text-body-lg text-ms-fog">
-                Renders only tell you so much. Here&rsquo;s where the demo van
+                Photos only tell you so much. Here&rsquo;s where the van
                 will be next — come walk through it, test the systems, and feel
-                the 3D-printed interior for yourself.
+                the craftsmanship for yourself.
               </p>
             </Reveal>
           </div>

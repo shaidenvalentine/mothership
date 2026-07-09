@@ -6,8 +6,8 @@ import { Media } from "@/components/media/Media";
 import { cn } from "@/lib/utils";
 
 /**
- * Section 6 — Reserve. Half-screen split: the interior (left) + the reservation
- * path (right). A 50% deposit secures the build slot (bucksd.com process).
+ * Section 6 — Reserve. Half-screen split: the interior (left) + the
+ * reservation path (right). A $25,000 deposit secures the next build slot.
  */
 export function ConfiguratorTeaser() {
   return (
@@ -16,8 +16,8 @@ export function ConfiguratorTeaser() {
       <div className="relative flex items-center justify-center bg-ms-obsidian p-10 lg:p-16">
         <Reveal scaleFrom={1.06} className="w-full max-w-xl">
           <Media
-            src="/images/render-bed.jpg"
-            alt="Mothership 3D-printed interior"
+            src="/images/ph-bed.jpg"
+            alt="Mothership interior"
             className="aspect-square w-full"
             sizes="(min-width: 1024px) 50vw, 100vw"
           />
@@ -32,8 +32,8 @@ export function ConfiguratorTeaser() {
             Reserve your Mothership.
           </h2>
           <p className="mt-6 text-body-lg text-ms-fog">
-            A 50% deposit secures your build slot. We purchase the van and begin
-            your build — about two months from deposit to keys.
+            A $25,000 deposit secures your build slot. Configure your spec,
+            book a consultation, and we&apos;ll design your Mothership together.
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <Link

@@ -1,15 +1,15 @@
 # Mothership
 
-Marketing site for Mothership — Mercedes Sprinter luxury stealth camper vans with
-proprietary 3D-printed interiors. One design, perfected through years of real-world
-experience. Dark, minimal, cinematic — Apple × Tesla × Polestar for off-grid vehicles.
+Marketing site for Mothership Vans — bespoke luxury off-road overland campers on
+the Mercedes-Benz Sprinter, designed in San Diego by Shaiden Valentine. Dark,
+minimal, cinematic — Apple × Tesla × Polestar for off-grid vehicles.
 
-**Status:** Foundation. Static homepage, design system, layout shell, route stubs,
-and typed content; real photography/renders wired in. No scroll animation / 3D yet.
+**Status:** Rebranded to the real Mothership Vans business (fleet of numbered
+builds, M5 flagship). Imagery is placeholder pending migration of the original
+photography from the old Squarespace site.
 
-**Content source:** product info, systems, process, and copy come from
-[bucksd.com](https://bucksd.com) (Buckley Van Conversion Co.). The "Mothership"
-wordmark is the brand layer on top.
+**Content source:** the live mothershipvans.com (Squarespace) and the real fleet
+record — see `CLAUDE.md` for the business context and claims that are safe to make.
 
 ## Tech stack
 

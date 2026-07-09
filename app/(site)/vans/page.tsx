@@ -7,9 +7,9 @@ import { Media } from "@/components/media/Media";
 import { vans } from "@/content/vans";
 
 export const metadata: Metadata = {
-  title: "Builds",
+  title: "The Fleet",
   description:
-    "Inside the Mothership — the stealth exterior, the lounge, the galley, and the bedroom. One design, perfected across every space.",
+    "Every Mothership so far — from Mothership 3 to the flagship Mothership 5 and the build in progress. Bespoke luxury overland campers, built in San Diego.",
 };
 
 export default function VansPage() {
@@ -17,16 +17,16 @@ export default function VansPage() {
     <main className="bg-ms-black px-6 pt-40 pb-32 lg:px-16">
       <div className="mx-auto max-w-[120rem]">
         <Reveal y={12}>
-          <span className="ms-caption text-ms-ion">The gallery</span>
+          <span className="ms-caption text-ms-ion">The fleet</span>
         </Reveal>
         <h1 className="mt-6 max-w-4xl font-display text-display-2xl leading-[0.98] text-ms-bone">
-          <WordReveal text="Inside the Mothership." />
+          <WordReveal text="Every Mothership so far." />
         </h1>
         <Reveal y={16} delay={0.1}>
           <p className="mt-8 max-w-2xl text-body-lg text-ms-fog">
-            One design, perfected across every space — a stealth exterior over a
-            3D-printed interior of real wood, leather, and stone. Step into each
-            room.
+            Each numbered build is bespoke — designed around its owner and
+            more advanced than the one before it. Mothership 5 is available
+            now; Mothership 6 is in build.
           </p>
         </Reveal>
 

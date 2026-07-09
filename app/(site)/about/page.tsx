@@ -10,21 +10,21 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "The story behind Mothership — Brandon Buckley's patent-pending 3D-printed van technology and Shaiden Valentine's brand, joined to build the luxury electric adventure van of the future.",
+    "The story behind Mothership — Shaiden Valentine's mission to build the most advanced and luxurious off-road overland campers in the world, from San Diego.",
 };
 
 const story = [
-  "Brandon Buckley started by building the most advanced stealth campervans in the industry — quietly turning out some of the nicest, most technologically advanced vans anyone had ever seen, out of a shop in San Diego.",
-  "Shaiden Valentine came across Brandon on YouTube and became a huge fan. He reached out, learned to build from him, and effectively apprenticed under Brandon — absorbing everything about how a world-class van comes together.",
-  "While Brandon pushed the engineering forward, Shaiden caught up fast — then mastered the other half of the equation: marketing, branding, and sales.",
-  "Seven years later, their paths had sharpened. Shaiden had started Mothership. Brandon had moved on to 3D-printed advanced interiors, leading the industry forward.",
-  "So they did the obvious thing — they merged. The best of both: Brandon's design and technology, Shaiden's brand and storytelling, in one company.",
-  "The result is the new Mothership: an all-electric, self-charging, fully off-grid camper van of the future. The vision they'd both always shared. And now it's ready.",
+  "Mothership was born from a passion for technology, adventure, and the freedom of the open road. Shaiden Valentine grew up in San Diego, and when those loves collided he dove head-first into the world of van conversions — crafting spaces that evoke freedom and connection.",
+  "Starting from scratch, he built Mothership into a seven-figure business designing and building bespoke luxury camper vans — mobile living spaces that have sold for over $400,000.",
+  "Every numbered build raised the bar. Mothership 3 put the brand on the map with an overland rig that could go anywhere and host everyone when it got there. Mothership 5 — two years in the making — became the flagship: a rolling smart home, a self-sufficient luxury basecamp, and Shaiden's own dream rig.",
+  "Along the way the team's vision expanded, incorporating the expertise of the craftsmen at SoCal Custom Vans to push the boundaries of what a van can be.",
+  "The mission has never changed: build the most advanced and luxurious off-road overland campers in the world — vehicles that are headquarters for adventure, combining the thrill of exploration with the comforts of home.",
+  "Mothership 6 is in build now. Yours could be next.",
 ];
 
 const roles = [
-  { name: "Brandon Buckley", role: "Head of Design & Technology" },
-  { name: "Shaiden Valentine", role: "Head of Sales, Marketing & Branding" },
+  { name: "Shaiden Valentine", role: "Founder & Lead Designer" },
+  { name: "SoCal Custom Vans", role: "Build Partner — San Diego" },
 ];
 
 export default function AboutPage() {
@@ -37,12 +37,12 @@ export default function AboutPage() {
             <span className="ms-caption">About</span>
           </Reveal>
           <h1 className="mt-6 max-w-4xl font-display text-display-2xl leading-[0.98] text-ms-bone">
-            <WordReveal text="How Mothership came together." />
+            <WordReveal text="Headquarters for adventure." />
           </h1>
           <Reveal y={16} delay={0.1}>
             <p className="mt-8 max-w-2xl text-body-lg text-ms-fog">
-              Two builders who spent seven years mastering opposite halves of the
-              same craft — and finally joined forces.
+              The mission: build the most advanced and luxurious off-road
+              overland campers in the world.
             </p>
           </Reveal>
         </div>
@@ -52,7 +52,7 @@ export default function AboutPage() {
       <section className="px-6 lg:px-16">
         <Reveal scaleFrom={1.04} className="mx-auto max-w-[120rem]">
           <Media
-            src="/images/hero-exterior-sunset.jpg"
+            src="/images/ph-exterior-1.jpg"
             alt="A Mothership van at sunset"
             className="aspect-[16/9] w-full"
             sizes="100vw"

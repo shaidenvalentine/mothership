@@ -1,35 +1,37 @@
+import Image from "next/image";
+
 import { Reveal } from "@/components/anim/Reveal";
 import { WordReveal } from "@/components/anim/WordReveal";
 
 /**
- * Section 4 — The material. Reframes 3D printing as a premium, high-tech build
- * method (carbon-fiber composite, not cheap plastic) with the engineering and
- * finish advantages that make it the right way to build a van.
+ * Section 4 — The systems. What makes a Mothership the most advanced van on
+ * the road: first-of-their-kind comforts backed by serious off-grid
+ * engineering.
  */
 const benefits = [
   {
-    title: "Carbon-fiber strong",
-    body: "Printed from aerospace-grade carbon-fiber composite filament — not the brittle plastic you're picturing.",
+    title: "Invisible induction",
+    body: "The cooktop disappears into the slate countertop when you're done — a Mothership exclusive the industry hadn't seen before.",
   },
   {
-    title: "Impossibly light",
-    body: "A fraction of the weight of wood or aluminum — more range, more payload, less to haul.",
+    title: "A real steam room",
+    body: "A full bath that doubles as a steam room, with a fine-mist shower head that uses a third of the water of a normal shower.",
   },
   {
-    title: "Waterproof & mold-resistant",
-    body: "Sealed, non-porous surfaces that shrug off moisture for the entire life of the van.",
+    title: "Power for weeks",
+    body: "Up to 15 kWh of self-heating lithium with high-output 48V inverting, solar, and alternator charging — silence instead of a generator.",
   },
   {
-    title: "Channels built in",
-    body: "Ducting and electrical runs are printed inside the cabinetry itself — nothing bolted on after.",
+    title: "Walkable solar",
+    body: "A 480-watt military-grade solar roof deck you can stand on — your rooftop patio charges the house.",
   },
   {
-    title: "Organic geometry",
-    body: "Flowing, ergonomic shapes that were simply impossible to build in wood or metal.",
+    title: "Climate that lasts",
+    body: "The most efficient DC air conditioning on the market runs 50–70 hours on a single charge.",
   },
   {
-    title: "Finished where it matters",
-    body: "Real wood, leather, and stone layered over the structure — technology you feel, not see.",
+    title: "Water for the long haul",
+    body: "Oversized fresh tanks and three-stage filtration keep the taps and the shower running long after everyone else heads home.",
   },
 ];
 
@@ -38,33 +40,28 @@ export function Technology() {
     <section className="bg-ms-black px-6 py-32 lg:px-16">
       <div className="mx-auto w-full max-w-[120rem]">
         <Reveal y={12}>
-          <span className="ms-caption">The material</span>
+          <span className="ms-caption">The systems</span>
         </Reveal>
         <h2 className="mt-6 max-w-4xl font-display text-display-xl leading-[1.04] text-ms-bone">
-          <WordReveal text="The most advanced way to build a van." />
+          <WordReveal text="The most advanced vans on the road." />
         </h2>
         <Reveal y={16} delay={0.1}>
           <p className="mt-8 max-w-2xl text-body-lg text-ms-fog">
-            Most people hear &ldquo;3D-printed&rdquo; and picture cheap plastic.
-            Ours is the opposite: aerospace-grade carbon-fiber composite, printed
-            into one seamless interior — then finished in the materials you&apos;d
-            expect in a five-star suite.
+            Every Mothership pairs the comforts of a five-star suite with
+            engineering built for weeks off the grid — technologies and
+            comforts that are the first of their kind in the industry.
           </p>
         </Reveal>
 
         <Reveal scaleFrom={1.04} className="mt-16">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl border border-ms-graphite/70 bg-ms-obsidian">
-            <video
-              className="absolute inset-0 h-full w-full object-cover"
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              poster="/images/render-consoles.png"
-            >
-              <source src="/images/tech-sizzle.mp4" type="video/mp4" />
-            </video>
+            <Image
+              src="/images/ph-systems.jpg"
+              alt="Mothership power systems"
+              fill
+              sizes="100vw"
+              className="object-cover"
+            />
           </div>
         </Reveal>
 

@@ -152,8 +152,8 @@ export default async function BuildTrackerPage({
 
         <footer className="mt-16 border-t border-ms-graphite/40 pt-6 text-xs text-ms-ash">
           Questions about your build? Reply to any of our emails or reach us at{" "}
-          <a href="mailto:brandon@bucksd.com" className="text-ms-fog hover:text-ms-bone">
-            brandon@bucksd.com
+          <a href="mailto:shaidenvalentine@gmail.com" className="text-ms-fog hover:text-ms-bone">
+            shaidenvalentine@gmail.com
           </a>
           .
         </footer>
