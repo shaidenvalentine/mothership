@@ -55,17 +55,19 @@ export const jennifer: DashboardContent = {
     layout:
       "Mothership 170, starting from the Concrete Oasis layout and adapted around your features and palette.",
     materials: [
-      "Walnut in the lead role — cabinets and/or counters.",
-      "Travertine, cork, and linen throughout.",
-      "Paperstone (or similar) cabinetry under consideration — possibly mixed uppers and lowers.",
-      "Micro-cement look in select areas — not everywhere.",
+      "Walnut in the lead role — cabinets, counters, and ceiling detail all in play.",
+      "Travertine, cork, and linen throughout — cork floors under serious consideration.",
+      "Paperstone (or similar) cabinetry under consideration — possibly mixed uppers and lowers, no hardware.",
+      "Micro-cement look in select areas — not everywhere. Warm-white micro-cement bath with teak slats: bright, European-spa feel.",
       "Textured matte walls with a drywall/concrete feel, plus wood paneling.",
       "Hidden induction cooktop — a sleek space-saver. Final call during the Design Phase.",
+      "Warm, dimmable ambient lighting throughout — big attention to mood.",
     ],
     priorities: [
       "Ample power and water — the anchor for everything else.",
       "Reliable connectivity for working from the road.",
       "A quality sound system with seamless phone control — Spotify all day.",
+      "Whole-van smart control from one screen — systems at your fingertips.",
       "Safety is a priority: camera and visibility systems, and suspension chosen for safety and comfort.",
     ],
     lifestyle: [
@@ -78,10 +80,11 @@ export const jennifer: DashboardContent = {
       "Guitar",
       "Yoga",
       "Paddle board",
+      "Light hikes",
       "Stargazing",
     ],
     destinations:
-      "Tahoe, beach camping, national parks, PCT-style drives, cross-country runs, Mexico and Canada.",
+      "Tahoe, beach camping, Joshua Tree, national parks, PCT-style drives, cross-country runs, Mexico and Canada.",
     drivingNote:
       "Comfort-focused — built for beautiful roads and good campsites, not extreme off-road.",
   },
@@ -89,7 +92,20 @@ export const jennifer: DashboardContent = {
   inspiration: {
     pinterestUrl: "https://pin.it/19oI5cUKt",
     pinterestLabel: "Jen's Inspiration Board — evolving",
-    images: [],
+    images: [
+      "/images/dashboards/jennifer/japandi-palette.jpg",
+      "/images/dashboards/jennifer/walnut-kitchen.jpg",
+      "/images/dashboards/jennifer/microcement-shower.jpg",
+      "/images/dashboards/jennifer/wood-palette-tray.jpg",
+      "/images/dashboards/jennifer/japandi-kitchen.jpg",
+      "/images/dashboards/jennifer/earth-clay-palette.jpg",
+      "/images/dashboards/jennifer/cork-floor-kitchen.jpg",
+      "/images/dashboards/jennifer/brass-shower.jpg",
+      "/images/dashboards/jennifer/neutral-colours.jpg",
+      "/images/dashboards/jennifer/walnut-kitchen-mood.jpg",
+      "/images/dashboards/jennifer/plaster-linen.jpg",
+      "/images/dashboards/jennifer/wood-travertine.jpg",
+    ],
     swatches: [
       {
         name: "Walnut",
@@ -170,10 +186,10 @@ export const jennifer: DashboardContent = {
 
   seedUpdate: {
     dateISO: "2026-08-03",
-    title: "Your dashboard is live",
-    body: "Welcome in, Jen. This is where your weekly updates will land — what happened, photos from the shop and the design desk, and what's coming next. We're in preliminary design now, shaping the brief and gathering inspiration.",
+    title: "Your notes and inspiration are in",
+    body: "Welcome in, Jen. Your build note and your Van Build board landed this week — the brief below is pulled straight from them, and a first round of your pins is up in the inspiration section. This is where your weekly updates will live: what happened, photos from the design desk and the shop, and what's coming next.",
     nextWeek:
-      "We'll keep building out your inspiration board and refining the design direction.",
+      "Digesting your spec note and starting to pull materials and samples, so we can make the most of our time together at the shop in mid-August.",
     photos: [],
   },
 
