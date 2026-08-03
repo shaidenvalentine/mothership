@@ -65,3 +65,46 @@ export async function verifySessionToken(
 }
 
 export const SESSION_MAX_AGE = SESSION_TTL_SECONDS;
+
+/* ------------------------------------------------------------------ */
+/* Client dashboard sessions — shared per-client passcode for the     */
+/* private /dashboard/[client] pages. Account-free by design: one     */
+/* passcode per client, minted into its own cookie so it never grants */
+/* admin access. Admin sessions also unlock any dashboard (preview).  */
+/* ------------------------------------------------------------------ */
+
+export const CLIENT_SESSION_COOKIE = "ms_client_session";
+const CLIENT_SESSION_TTL_SECONDS = 60 * 60 * 24 * 30; // 30 days
+export const CLIENT_SESSION_MAX_AGE = CLIENT_SESSION_TTL_SECONDS;
+
+/** Passcode env var per client, e.g. DASHBOARD_PASSCODE_JENNIFER. */
+function clientPasscode(slug: string): string {
+  const envKey = `DASHBOARD_PASSCODE_${slug.toUpperCase().replace(/-/g, "_")}`;
+  return process.env[envKey] || `mothership-${slug}`;
+}
+
+export function verifyClientPasscode(slug: string, input: string): boolean {
+  return timingSafeEqual(input, clientPasscode(slug));
+}
+
+export async function createClientSessionToken(slug: string): Promise<string> {
+  return new SignJWT({ role: "client", slug })
+    .setProtectedHeader({ alg: "HS256" })
+    .setIssuedAt()
+    .setExpirationTime(`${CLIENT_SESSION_TTL_SECONDS}s`)
+    .sign(secretKey());
+}
+
+/** True if the token is a valid, unexpired client session for this slug. */
+export async function verifyClientSessionToken(
+  token: string | undefined,
+  slug: string,
+): Promise<boolean> {
+  if (!token) return false;
+  try {
+    const { payload } = await jwtVerify(token, secretKey());
+    return payload.role === "client" && payload.slug === slug;
+  } catch {
+    return false;
+  }
+}

@@ -12,6 +12,8 @@ import {
   bookings,
   buildUpdates,
   commissions,
+  dashboardComments,
+  dashboardUpdates,
   orders,
   payments,
   settings,
@@ -24,6 +26,9 @@ import {
   type BuildStage,
   type BuildUpdate,
   type Commission,
+  type CommentAuthorRole,
+  type DashboardComment,
+  type DashboardUpdate,
   type CommissionBasis,
   type CommissionKind,
   type Order,
@@ -335,6 +340,79 @@ export async function addBuildUpdate(input: {
 export async function deleteBuildUpdate(id: number): Promise<void> {
   if (!db) return;
   await db.delete(buildUpdates).where(eq(buildUpdates.id, id));
+}
+
+/* --------------------------- client dashboards --------------------------- */
+export async function listDashboardUpdates(
+  clientSlug: string,
+  opts?: { publishedOnly?: boolean },
+): Promise<DashboardUpdate[]> {
+  if (!db) return [];
+  const conds = [eq(dashboardUpdates.clientSlug, clientSlug)];
+  if (opts?.publishedOnly) conds.push(eq(dashboardUpdates.published, true));
+  return db
+    .select()
+    .from(dashboardUpdates)
+    .where(and(...conds))
+    .orderBy(desc(dashboardUpdates.createdAt));
+}
+
+export async function addDashboardUpdate(input: {
+  clientSlug: string;
+  title: string;
+  body?: string | null;
+  nextWeek?: string | null;
+  photos?: string[];
+  published?: boolean;
+}): Promise<void> {
+  if (!db) return;
+  await db.insert(dashboardUpdates).values({
+    clientSlug: input.clientSlug,
+    title: input.title,
+    body: input.body ?? null,
+    nextWeek: input.nextWeek ?? null,
+    photos: input.photos ?? [],
+    published: input.published ?? true,
+  });
+}
+
+export async function deleteDashboardUpdate(id: number): Promise<void> {
+  if (!db) return;
+  await db.delete(dashboardUpdates).where(eq(dashboardUpdates.id, id));
+}
+
+/** Oldest-first — thread assembly (top-level + replies) happens in the UI. */
+export async function listDashboardComments(
+  clientSlug: string,
+): Promise<DashboardComment[]> {
+  if (!db) return [];
+  return db
+    .select()
+    .from(dashboardComments)
+    .where(eq(dashboardComments.clientSlug, clientSlug))
+    .orderBy(dashboardComments.createdAt);
+}
+
+export async function addDashboardComment(input: {
+  clientSlug: string;
+  parentId?: number | null;
+  authorRole: CommentAuthorRole;
+  authorName: string;
+  body: string;
+}): Promise<void> {
+  if (!db) return;
+  await db.insert(dashboardComments).values({
+    clientSlug: input.clientSlug,
+    parentId: input.parentId ?? null,
+    authorRole: input.authorRole,
+    authorName: input.authorName,
+    body: input.body,
+  });
+}
+
+export async function deleteDashboardComment(id: number): Promise<void> {
+  if (!db) return;
+  await db.delete(dashboardComments).where(eq(dashboardComments.id, id));
 }
 
 /* ------------------------------- bookings ------------------------------- */

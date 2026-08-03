@@ -200,6 +200,41 @@ export const buildUpdates = pgTable("build_updates", {
 });
 
 /* ------------------------------------------------------------------ */
+/* Client dashboards — weekly updates + threaded comments for the     */
+/* passcode-gated /dashboard/[client] pages. Keyed by content slug    */
+/* (clients here may be pre-deposit, so no orders row is required).   */
+/* ------------------------------------------------------------------ */
+export const dashboardUpdates = pgTable("dashboard_updates", {
+  id: serial("id").primaryKey(),
+  clientSlug: text("client_slug").notNull(),
+  title: text("title").notNull(),
+  body: text("body"),
+  /** "What's happening next week" footer line on the update card. */
+  nextWeek: text("next_week"),
+  /** Vercel Blob URLs. */
+  photos: jsonb("photos").$type<string[]>().notNull().default([]),
+  published: boolean("published").notNull().default(true),
+  createdAt: timestamp("created_at", { withTimezone: true })
+    .notNull()
+    .defaultNow(),
+});
+
+export type CommentAuthorRole = "client" | "team";
+
+export const dashboardComments = pgTable("dashboard_comments", {
+  id: serial("id").primaryKey(),
+  clientSlug: text("client_slug").notNull(),
+  /** Null = top-level thread; set = reply to that comment (one level deep). */
+  parentId: integer("parent_id"),
+  authorRole: text("author_role").$type<CommentAuthorRole>().notNull(),
+  authorName: text("author_name").notNull(),
+  body: text("body").notNull(),
+  createdAt: timestamp("created_at", { withTimezone: true })
+    .notNull()
+    .defaultNow(),
+});
+
+/* ------------------------------------------------------------------ */
 /* Bookings — the rental / demo-van calendar (DB form of the blocks). */
 /* ------------------------------------------------------------------ */
 export type BookingStatus = "booked" | "held" | "pending";
@@ -288,6 +323,8 @@ export type TeamMember = typeof teamMembers.$inferSelect;
 export type Commission = typeof commissions.$inferSelect;
 export type Payment = typeof payments.$inferSelect;
 export type BuildUpdate = typeof buildUpdates.$inferSelect;
+export type DashboardUpdate = typeof dashboardUpdates.$inferSelect;
+export type DashboardComment = typeof dashboardComments.$inferSelect;
 export type Booking = typeof bookings.$inferSelect;
 export type Setting = typeof settings.$inferSelect;
 export type ActivityEntry = typeof activityLog.$inferSelect;

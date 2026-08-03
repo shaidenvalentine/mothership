@@ -293,3 +293,73 @@ html.lenis body {
   text-transform: uppercase;
   color: var(--color-ms-fog);
 }
+
+/* ============================================================
+   Client-dashboard theme — Japandi warm-minimal palette used by
+   /dashboard/* only. Utilities: bg-jn-*, text-jn-*, font-serif-warm.
+   Derived from Jen's material palette: walnut, travertine, cork,
+   linen, micro-cement.
+   ============================================================ */
+@theme {
+  --color-jn-walnut: #5c4433;
+  --color-jn-cream: #e9e2d6; /* travertine — page bg */
+  --color-jn-linen: #f6f2ea; /* cards / surfaces */
+  --color-jn-cork: #c0a184;
+  --color-jn-sage: #8b8a6e;
+  --color-jn-charcoal: #2e2a26; /* body text — matte, never pure black */
+
+  --font-serif-warm: var(--font-fraunces), "Fraunces", Georgia, serif;
+}
+
+/* Semantic remap scoped to the dashboard wrapper — the dark site
+   :root above stays untouched. */
+.client-dashboard {
+  --background: var(--color-jn-cream);
+  --foreground: var(--color-jn-charcoal);
+  --card: var(--color-jn-linen);
+  --card-foreground: var(--color-jn-charcoal);
+  --popover: var(--color-jn-linen);
+  --popover-foreground: var(--color-jn-charcoal);
+  --primary: var(--color-jn-walnut);
+  --primary-foreground: var(--color-jn-linen);
+  --secondary: var(--color-jn-cork);
+  --secondary-foreground: var(--color-jn-charcoal);
+  --muted: var(--color-jn-linen);
+  --muted-foreground: color-mix(
+    in oklch,
+    var(--color-jn-charcoal) 62%,
+    var(--color-jn-cream)
+  );
+  --accent: var(--color-jn-sage);
+  --accent-foreground: var(--color-jn-linen);
+  --border: color-mix(in oklch, var(--color-jn-walnut) 16%, transparent);
+  --input: color-mix(in oklch, var(--color-jn-walnut) 22%, transparent);
+  --ring: var(--color-jn-cork);
+
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Warm serif headings — overrides the base-layer Geist rule. */
+.client-dashboard h1,
+.client-dashboard h2,
+.client-dashboard h3,
+.client-dashboard h4 {
+  font-family: var(--font-serif-warm);
+  font-weight: 450; /* Fraunces variable axis — soft, not bold */
+  letter-spacing: -0.01em;
+}
+
+/* Subtle micro-cement / plaster grain (inline SVG turbulence). */
+.texture-plaster {
+  position: relative;
+}
+.texture-plaster::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}

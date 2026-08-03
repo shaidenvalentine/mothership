@@ -12,6 +12,7 @@ const LINKS = [
   { href: "/admin/performance", label: "Performance" },
   { href: "/admin/calendar", label: "Rental calendar" },
   { href: "/admin/customers", label: "Customers" },
+  { href: "/admin/dashboards", label: "Client dashboards" },
   { href: "/admin/settings", label: "Settings" },
 ];
 
