@@ -92,6 +92,8 @@ export interface DashboardContent {
   /** Fallback weekly update rendered when the DB has no rows yet. */
   seedUpdate: SeedUpdate;
   contactEmail: string;
+  /** WhatsApp number in international digits-only form (for wa.me links). */
+  whatsappNumber?: string;
 }
 
 import { jennifer } from "./jennifer";

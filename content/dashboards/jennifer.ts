@@ -312,4 +312,5 @@ export const jennifer: DashboardContent = {
   },
 
   contactEmail: "shaidenvalentine@gmail.com",
+  whatsappNumber: "17604021716",
 };
