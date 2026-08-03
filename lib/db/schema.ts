@@ -219,6 +219,19 @@ export const dashboardUpdates = pgTable("dashboard_updates", {
     .defaultNow(),
 });
 
+/** Preliminary/design renders posted by the team — one row per image. */
+export const dashboardRenders = pgTable("dashboard_renders", {
+  id: serial("id").primaryKey(),
+  clientSlug: text("client_slug").notNull(),
+  /** Vercel Blob URL. */
+  url: text("url").notNull(),
+  caption: text("caption"),
+  published: boolean("published").notNull().default(true),
+  createdAt: timestamp("created_at", { withTimezone: true })
+    .notNull()
+    .defaultNow(),
+});
+
 export type CommentAuthorRole = "client" | "team";
 
 export const dashboardComments = pgTable("dashboard_comments", {
@@ -325,6 +338,7 @@ export type Payment = typeof payments.$inferSelect;
 export type BuildUpdate = typeof buildUpdates.$inferSelect;
 export type DashboardUpdate = typeof dashboardUpdates.$inferSelect;
 export type DashboardComment = typeof dashboardComments.$inferSelect;
+export type DashboardRender = typeof dashboardRenders.$inferSelect;
 export type Booking = typeof bookings.$inferSelect;
 export type Setting = typeof settings.$inferSelect;
 export type ActivityEntry = typeof activityLog.$inferSelect;

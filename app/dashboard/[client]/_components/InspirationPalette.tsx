@@ -31,14 +31,15 @@ export function InspirationPalette({ content }: { content: DashboardContent }) {
       </a>
 
       {inspiration.images.length > 0 ? (
-        <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <div className="mt-6 columns-2 gap-3 sm:columns-3">
           {inspiration.images.map((src) => (
             // eslint-disable-next-line @next/next/no-img-element
             <img
               key={src}
               src={src}
               alt=""
-              className="aspect-square w-full rounded-2xl object-cover"
+              loading="lazy"
+              className="mb-3 w-full break-inside-avoid rounded-2xl"
             />
           ))}
         </div>

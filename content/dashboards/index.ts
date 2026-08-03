@@ -38,6 +38,11 @@ export interface SeedUpdate {
   photos: string[];
 }
 
+export interface DesignNoteArea {
+  area: string;
+  items: string[];
+}
+
 export interface DashboardContent {
   slug: string;
   clientName: string;
@@ -46,6 +51,16 @@ export interface DashboardContent {
   /** One-line welcome note from Shaiden. */
   welcome: string;
   timeline: TimelinePhase[];
+  /** Preliminary renders section copy (images are dynamic, admin-posted). */
+  renders: {
+    intro: string;
+    empty: string;
+  };
+  /** Her working design notes, grouped by area — from her build note. */
+  designNotes: {
+    intro: string;
+    areas: DesignNoteArea[];
+  };
   vision: {
     intro: string;
     feel: string[];

@@ -13,6 +13,7 @@ import {
   buildUpdates,
   commissions,
   dashboardComments,
+  dashboardRenders,
   dashboardUpdates,
   orders,
   payments,
@@ -28,6 +29,7 @@ import {
   type Commission,
   type CommentAuthorRole,
   type DashboardComment,
+  type DashboardRender,
   type DashboardUpdate,
   type CommissionBasis,
   type CommissionKind,
@@ -379,6 +381,41 @@ export async function addDashboardUpdate(input: {
 export async function deleteDashboardUpdate(id: number): Promise<void> {
   if (!db) return;
   await db.delete(dashboardUpdates).where(eq(dashboardUpdates.id, id));
+}
+
+export async function listDashboardRenders(
+  clientSlug: string,
+  opts?: { publishedOnly?: boolean },
+): Promise<DashboardRender[]> {
+  if (!db) return [];
+  const conds = [eq(dashboardRenders.clientSlug, clientSlug)];
+  if (opts?.publishedOnly) conds.push(eq(dashboardRenders.published, true));
+  return db
+    .select()
+    .from(dashboardRenders)
+    .where(and(...conds))
+    .orderBy(desc(dashboardRenders.createdAt));
+}
+
+/** One row per image; a shared caption applies to the whole batch. */
+export async function addDashboardRenders(input: {
+  clientSlug: string;
+  urls: string[];
+  caption?: string | null;
+}): Promise<void> {
+  if (!db || input.urls.length === 0) return;
+  await db.insert(dashboardRenders).values(
+    input.urls.map((url) => ({
+      clientSlug: input.clientSlug,
+      url,
+      caption: input.caption ?? null,
+    })),
+  );
+}
+
+export async function deleteDashboardRender(id: number): Promise<void> {
+  if (!db) return;
+  await db.delete(dashboardRenders).where(eq(dashboardRenders.id, id));
 }
 
 /** Oldest-first — thread assembly (top-level + replies) happens in the UI. */

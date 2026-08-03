@@ -5,8 +5,10 @@ import { revalidatePath } from "next/cache";
 import { getDashboardContent } from "@/content/dashboards";
 import {
   addDashboardComment,
+  addDashboardRenders,
   addDashboardUpdate,
   deleteDashboardComment,
+  deleteDashboardRender,
   deleteDashboardUpdate,
   logActivity,
 } from "@/lib/db/queries";
@@ -37,6 +39,28 @@ export async function addClientUpdate(slug: string, formData: FormData) {
 export async function deleteClientUpdate(slug: string, id: number) {
   await deleteDashboardUpdate(id);
   await logActivity("dashboard.update.delete", `${slug} #${id}`);
+  revalidateDashboard(slug);
+}
+
+export async function addClientRenders(slug: string, formData: FormData) {
+  if (!getDashboardContent(slug)) return;
+  const urls = String(formData.get("urls") ?? "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (urls.length === 0) return;
+  await addDashboardRenders({
+    clientSlug: slug,
+    urls,
+    caption: String(formData.get("caption") ?? "") || null,
+  });
+  await logActivity("dashboard.render", `${slug} ×${urls.length}`);
+  revalidateDashboard(slug);
+}
+
+export async function deleteClientRender(slug: string, id: number) {
+  await deleteDashboardRender(id);
+  await logActivity("dashboard.render.delete", `${slug} #${id}`);
   revalidateDashboard(slug);
 }
 

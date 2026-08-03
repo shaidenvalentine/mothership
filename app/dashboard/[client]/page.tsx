@@ -3,14 +3,20 @@ import { notFound } from "next/navigation";
 
 import { getDashboardContent } from "@/content/dashboards";
 import { isDbConfigured } from "@/lib/db";
-import { listDashboardComments, listDashboardUpdates } from "@/lib/db/queries";
+import {
+  listDashboardComments,
+  listDashboardRenders,
+  listDashboardUpdates,
+} from "@/lib/db/queries";
 
 import { BuildPlan } from "./_components/BuildPlan";
 import { CommentsSection } from "./_components/CommentsSection";
 import { DashboardFooter } from "./_components/DashboardFooter";
 import { DashboardHero } from "./_components/DashboardHero";
+import { DesignNotes } from "./_components/DesignNotes";
 import { InspirationPalette } from "./_components/InspirationPalette";
 import { PaymentSchedule } from "./_components/PaymentSchedule";
+import { RendersGallery } from "./_components/RendersGallery";
 import { SectionNav } from "./_components/SectionNav";
 import { TimelineStepper } from "./_components/TimelineStepper";
 import { TutorialsPlaceholder } from "./_components/TutorialsPlaceholder";
@@ -43,9 +49,10 @@ export default async function ClientDashboardPage({
   const content = getDashboardContent(client);
   if (!content) notFound();
 
-  const [updates, comments] = await Promise.all([
+  const [updates, comments, renders] = await Promise.all([
     listDashboardUpdates(content.slug, { publishedOnly: true }),
     listDashboardComments(content.slug),
+    listDashboardRenders(content.slug, { publishedOnly: true }),
   ]);
 
   return (
@@ -55,7 +62,9 @@ export default async function ClientDashboardPage({
         <SectionNav />
         <TimelineStepper content={content} />
         <UpdatesFeed content={content} updates={updates} />
+        <RendersGallery content={content} renders={renders} />
         <VisionBrief content={content} />
+        <DesignNotes content={content} />
         <InspirationPalette content={content} />
         <CommentsSection
           slug={content.slug}

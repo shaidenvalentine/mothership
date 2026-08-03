@@ -43,6 +43,97 @@ export const jennifer: DashboardContent = {
     },
   ],
 
+  renders: {
+    intro:
+      "As the design takes shape, renders of your van land here — layouts, materials, and lighting studies you can react to from anywhere.",
+    empty:
+      "Your first preliminary renders are in the works — they'll appear here as the design comes to life.",
+  },
+
+  designNotes: {
+    intro:
+      "Your working notes, straight from your build note — organized by area. Everything here is a point of discussion, not a commitment; we'll refine it together through the design phase.",
+    areas: [
+      {
+        area: "Layout & flow",
+        items: [
+          "Concrete Oasis layout as the base, modified: front lounge, sliding partition to the cockpit, lifting bed, mid-galley with extended counter along the entry door, rear bath.",
+          "Okay with a smaller garage to gain living and bathroom space; toilet slides away hidden into the garage.",
+          "Skylight above the bed; kitchen windows.",
+          "Sofa converts to a second bed — slide-out support, long back cushion doubles as the mattress.",
+          "Clothing storage with top hanging area, drawers below, and an integrated laundry chute to the garage.",
+          "Entry: pull-out table with storage cube on the right, drop-down flat table on the left.",
+          "Sliding built-in mosquito nets and residential-style blackout shades; custom window boxes so windows read finished, like a home.",
+          "Full sliding pocket-style partition — walnut or a contrasting panel.",
+          "Hidden magnets anywhere they make sense; a dedicated place for the guitar.",
+        ],
+      },
+      {
+        area: "Living room",
+        items: [
+          "L-shaped sofa with custom 5\" cushions and long, high back cushions — light textured fabric in cream, warm grey, and beige tones.",
+          "Walnut (or another warm wood) swing-arm table.",
+          "Inset cubbies on the main living wall for storage and decor; drop-down night table that stores flush; long cubby at the head of the bed as a nightstand with USB-C.",
+          "Comfortable 4–5\" foam bed — supportive but not too soft.",
+          "Walnut strip detail under the bed, with warm under-bed lighting for an ambient lounge glow.",
+          "TV nook at the front that doubles as office space.",
+        ],
+      },
+      {
+        area: "Walls, floors & ceiling",
+        items: [
+          "Old-world matte textured walls — a drywall/plaster feel in medium-light warm grey putty or warm spa white.",
+          "Micro-cement look in select areas — loved, but used deliberately, not everywhere.",
+          "Walnut ceiling detail — 2\" strips or something more unique.",
+          "Cork floors in the running — or a solid concrete-look surface.",
+          "No fabric on walls; every surface easy to keep clean.",
+        ],
+      },
+      {
+        area: "Kitchen",
+        items: [
+          "Hidden induction cooktop integrated into the countertop is the dream — material-dependent, final call in the design phase.",
+          "Two directions in play: mid-century walnut cabinets with rectangle hand cutouts (no hardware), or walnut slab counters with Paperstone/Fenix cabinets — possibly mixing uppers and lowers.",
+          "Brushed brass (or matte black) large sink and faucet, plus a filtered-water faucet and integrated soap dispensers.",
+          "Palette stays on the lighter end — no dark tones other than walnut.",
+          "Kitchen window for plants and herbs; cutout cover over the sink for extra prep space.",
+          "Pull-out trash, pull-out pantry, spice drawer, and custom drawer organizers throughout.",
+          "Large fridge/freezer faced in walnut veneer; combi microwave/air-fryer unit tucked low near the entry.",
+          "Counter extends along the entry door — serving space, desk, and more storage below.",
+        ],
+      },
+      {
+        area: "Bathroom",
+        items: [
+          "Warm-white micro-cement throughout — walls, sink, and vanity fabricated as one solid waterproof surface.",
+          "Infinity-style shower with teak slats on the pan and teak accents.",
+          "Brass hardware preferred (black second) — bright, warm, European-spa feel.",
+          "Oblong medicine cabinet + mirror combo with storage; full-length mirror opposite.",
+          "Vanity ledge and sides sized for real use — prep, makeup, everyday.",
+          "Toilet tucks away out of sight behind a proper door.",
+        ],
+      },
+      {
+        area: "Lighting & control",
+        items: [
+          "Ambient dimmable lighting throughout — warm color temperatures, big attention to mood.",
+          "Manual dimmer knobs at the entry — solid, tactile, beautiful.",
+          "Magnet-mounted rechargeable accent lights along key strips.",
+          "All systems controlled from one screen — simple, seamless, everything at your fingertips.",
+        ],
+      },
+      {
+        area: "Exterior look",
+        items: [
+          "Matte black wrap — curious about subtle color-shifting options.",
+          "Matte black rims and good-looking all-terrain tires — sexy, not flashy.",
+          "Low-profile exterior lighting — just what's needed to be safe, nothing obnoxious.",
+          "A bit of lift, walkable solar roof deck, and a clean bumper upgrade.",
+        ],
+      },
+    ],
+  },
+
   vision: {
     intro:
       "This is the brief we're designing to — pulled straight from your own words. It evolves with you; drop new thoughts in the comments any time.",
@@ -101,10 +192,37 @@ export const jennifer: DashboardContent = {
       "/images/dashboards/jennifer/earth-clay-palette.jpg",
       "/images/dashboards/jennifer/cork-floor-kitchen.jpg",
       "/images/dashboards/jennifer/brass-shower.jpg",
+      "/images/dashboards/jennifer/biophilic-sitting.jpg",
       "/images/dashboards/jennifer/neutral-colours.jpg",
       "/images/dashboards/jennifer/walnut-kitchen-mood.jpg",
       "/images/dashboards/jennifer/plaster-linen.jpg",
+      "/images/dashboards/jennifer/farmhouse-kitchen.jpg",
       "/images/dashboards/jennifer/wood-travertine.jpg",
+      "/images/dashboards/jennifer/concrete-shower-plants.jpg",
+      "/images/dashboards/jennifer/textile-palette.jpg",
+      "/images/dashboards/jennifer/japandi-fireplace.jpg",
+      "/images/dashboards/jennifer/limewash-stack.jpg",
+      "/images/dashboards/jennifer/travertine-dining.jpg",
+      "/images/dashboards/jennifer/walnut-brass-materials.jpg",
+      "/images/dashboards/jennifer/stone-sink-bath.jpg",
+      "/images/dashboards/jennifer/biophilic-living.jpg",
+      "/images/dashboards/jennifer/texture-palette.jpg",
+      "/images/dashboards/jennifer/curved-sofa-living.jpg",
+      "/images/dashboards/jennifer/materials-flatlay.jpg",
+      "/images/dashboards/jennifer/walnut-shower-closet.jpg",
+      "/images/dashboards/jennifer/plants-lounge.jpg",
+      "/images/dashboards/jennifer/wood-bowl-textiles.jpg",
+      "/images/dashboards/jennifer/travertine-kitchen.jpg",
+      "/images/dashboards/jennifer/beam-bench-living.jpg",
+      "/images/dashboards/jennifer/plaster-shower-warm.jpg",
+      "/images/dashboards/jennifer/rustic-shelves.jpg",
+      "/images/dashboards/jennifer/concrete-kitchen-greens.jpg",
+      "/images/dashboards/jennifer/forest-sofa.jpg",
+      "/images/dashboards/jennifer/rustic-table-living.jpg",
+      "/images/dashboards/jennifer/leather-loft-living.jpg",
+      "/images/dashboards/jennifer/boho-lounge.jpg",
+      "/images/dashboards/jennifer/cork-texture.jpg",
+      "/images/dashboards/jennifer/bohemian-living.jpg",
     ],
     swatches: [
       {

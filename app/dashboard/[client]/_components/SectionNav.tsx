@@ -1,7 +1,9 @@
 const links = [
   { label: "Timeline", href: "#timeline" },
   { label: "Updates", href: "#updates" },
+  { label: "Renders", href: "#renders" },
   { label: "Your Vision", href: "#vision" },
+  { label: "Design Notes", href: "#notes" },
   { label: "Inspiration", href: "#inspiration" },
   { label: "Ideas & Comments", href: "#comments" },
   { label: "Payments", href: "#payments" },
